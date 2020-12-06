@@ -24,3 +24,9 @@ You can untie this one-way connection between the record and the actual Step by 
 If in doubt which record manages which Step, check the _Plugin Step Id_ against Id of the the Step in PRT.
 
 ![PluginType](Pictures/PRT_Manage.png)  
+
+One more note: Since version 2.0.0.0 it is also possible to have Service Endpoints as Event Handlers (formerly the field was called _Plugin Type Name_).
+Just reference them by name in the _Plugin Event Handler_ entity. You can then select them in the _Event Handler_ Lookup on the _Plugin Step Registration_.
+
+![PluginType](Pictures/EH_Creation.png)  
+
